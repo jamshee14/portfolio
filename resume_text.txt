@@ -1,0 +1,90 @@
+Khalander Jamsheed
+
+Mangalore, KA | +91 7899533427 | kjamshee14@gmail.com
+
+LinkedIn: khalander-jamsheed | GitHub: jamshee14
+
+Professional Summary
+
+Final-year CSBS student and Backend Development Intern at LogicHive. Specialized in architecting high-performance,
+
+asynchronous systems using FastAPI. Experienced in designing event-driven architectures, automated 3D data pipelines,
+
+and cloud-native monitoring.
+
+Technical Skills
+• Primary Stack: Python, FastAPI, RESTful API Design, PostgreSQL, SQL.
+• Distributed Systems: Apache Kafka, Redis, Celery, RabbitMQ, Message Queues.
+• Cloud & Database: Supabase, AWS (S3/EC2), pgvector, Database Schema Design.
+• DevOps & Monitoring: Docker, Kubernetes, Postman, Prometheus, Grafana, ELK Stack, Git.
+• Domain Expertise: JWT Authentication, Bcrypt Hashing, Microservices, RAG (AI Search).
+
+Professional Experience
+
+LogicHive
+
+Backend Development Intern
+
+Jan 2026 – Present
+
+Mangaluru, KA
+
+• Developed a centralized system to manage and track high-fidelity 3D assets via cloud storage.
+• Built an automated conversion pipeline transforming 3D meshes into PCD formats for AI training.
+• Secured company assets by implementing a custom JWT-based role-access authentication layer.
+• Streamlined data ingestion processes, reducing time-to-production for 3D assets in cloud buckets.
+
+Engineering Projects
+
+Distributed Real-Time Event Streaming Platform
+
+FastAPI, Apache Kafka, RabbitMQ, Redis, Kubernetes
+
+• Created a messaging hub for microservice communication, preventing system-wide dependencies.
+• Engineered a Redis caching layer to handle traffic spikes and ensure zero-delay event processing.
+• Orchestrated infrastructure to automatically scale based on real-time demand, optimizing costs.
+
+Scalable Semantic Search Engine for Enterprise Data
+
+Python, pgvector, OpenAI API, AWS EC2, FastAPI
+
+• Built an intelligent search tool enabling semantic discovery across unstructured PDF and text data.
+• Integrated an AI retrieval system that summarizes corporate documents into concise answers.
+
+Cloud-Native Observability & Monitoring Suite
+
+ELK Stack, Prometheus, Grafana, Docker, PostgreSQL
+
+• Developed a health dashboard tracking API performance metrics to identify and fix bottlenecks.
+• Built a centralized logging system via ELK Stack for faster debugging and security auditing.
+• Implemented automated alerting for critical service failures, reducing incident response time by 50%.
+
+Achievements
+• State-Level Athlete: Represented the Karnataka U-16 Cricket Team; elite-level discipline.
+• Sports Leadership: Awarded ”Individual Sports Champion” for excellence in athletics.
+
+Education
+
+St. Joseph Engineering College
+
+Bachelor of Engineering in CSBS
+
+PUC / SSLC (Karnataka State Board)
+
+Focus on Physics, Chemistry, and Mathematics.
+
+1
+
+[Architecture]
+
+[Architecture]
+
+[Architecture]
+
+2022 – 2026
+
+Mangaluru, KA
+
+84% / 84%
+
+

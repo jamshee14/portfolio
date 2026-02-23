@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khalander Jamsheed | Backend Engineer</title>
+    <meta name="description"
+        content="Backend Developer specializing in FastAPI, Kafka, Redis, Docker and cloud-native systems. Final-year CSBS student and intern at LogicHive." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Particle Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Ambient Blobs -->
+    <div class="ambient-blob blob-1"></div>
+    <div class="ambient-blob blob-2"></div>
+    <div class="ambient-blob blob-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-logo">
+            <span class="logo-bracket">&lt;</span>KJ<span class="logo-bracket">/&gt;</span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="resume.pdf" download class="btn btn-nav">
+                <i class="fas fa-download"></i> Resume
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-left">
+            <div class="hero-tag animated-in" style="--delay:0.1s">
+                <span class="tag-dot"></span> Open to Backend Roles
+            </div>
+
+            <h1 class="hero-name animated-in" style="--delay:0.25s">
+                Khalander<br /><span class="name-accent">Jamsheed</span>
+            </h1>
+
+            <div class="hero-title animated-in" style="--delay:0.4s">
+                <span class="static-text">I architect </span>
+                <span class="typed-text" id="typedText"></span>
+                <span class="cursor-blink">|</span>
+            </div>
+
+            <p class="hero-summary animated-in" style="--delay:0.55s">
+                Final-year <span class="hl">CSBS</span> student &amp; Backend Intern at
+                <span class="hl">LogicHive</span>. Building high-performance,
+                <span class="hl">asynchronous</span> systems with FastAPI, Kafka &amp; Kubernetes.
+            </p>
+
+            <div class="hero-actions animated-in" style="--delay:0.7s">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> View Projects
+                </a>
+                <a href="#contact" class="btn btn-ghost">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </a>
+            </div>
+
+            <div class="hero-social animated-in" style="--delay:0.85s">
+                <a href="https://linkedin.com/in/khalander-jamsheed" target="_blank" class="social-link"
+                    title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/jamshee14" target="_blank" class="social-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:kjamshee14@gmail.com" class="social-link" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="tel:+917899533427" class="social-link" title="Phone">
+                    <i class="fas fa-phone"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-right animated-in" style="--delay:0.3s">
+            <!-- Avatar ring -->
+            <div class="avatar-wrapper">
+                <div class="avatar-ring ring-outer"></div>
+                <div class="avatar-ring ring-inner"></div>
+                <div class="avatar-core">
+                    <span>KJ</span>
+                </div>
+                <!-- Orbiting tech icons -->
+                <div class="orbit orbit-1">
+                    <div class="orbit-dot" style="--i:0"><i class="fa-brands fa-python"></i></div>
+                    <div class="orbit-dot" style="--i:1"><img src="https://cdn.simpleicons.org/fastapi/009688"
+                            width="24" height="24" alt="FastAPI" /></div>
+                    <div class="orbit-dot" style="--i:2"><img src="https://cdn.simpleicons.org/apachekafka/ffffff"
+                            width="24" height="24" alt="Kafka" /></div>
+                    <div class="orbit-dot" style="--i:3"><img src="https://cdn.simpleicons.org/redis/FF4438" width="24"
+                            height="24" alt="Redis" /></div>
+                </div>
+                <div class="orbit orbit-2">
+                    <div class="orbit-dot" style="--i:0"><i class="fa-brands fa-docker"></i></div>
+                    <div class="orbit-dot" style="--i:1"><img src="https://cdn.simpleicons.org/kubernetes/326CE5"
+                            width="24" height="24" alt="K8s" /></div>
+                    <div class="orbit-dot" style="--i:2"><i class="fa-brands fa-aws"></i></div>
+                </div>
+            </div>
+
+            <!-- Code card -->
+            <div class="code-card glass-card">
+                <div class="code-card-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="code-filename">main.py</span>
+                </div>
+                <pre class="code-body"><code><span class="kw">from</span> fastapi <span class="kw">import</span> FastAPI
+<span class="kw">from</span> kafka <span class="kw">import</span> KafkaProducer
+<span class="kw">import</span> redis
+
+app <span class="punct">=</span> FastAPI<span class="punct">()</span>
+cache <span class="punct">=</span> redis<span class="punct">.</span>Redis<span class="punct">(</span>host<span class="punct">=</span><span class="str">"localhost"</span><span class="punct">)</span>
+
+<span class="dec">@app.post</span><span class="punct">(</span><span class="str">"/stream"</span><span class="punct">)</span>
+<span class="kw">async def</span> <span class="fn">stream_event</span><span class="punct">(</span>data<span class="punct">:</span> dict<span class="punct">):</span>
+    <span class="cm"># Publish → Kafka → Redis cache</span>
+    producer<span class="punct">.</span>send<span class="punct">(</span><span class="str">"events"</span><span class="punct">,</span> data<span class="punct">)</span>
+    cache<span class="punct">.</span>setex<span class="punct">(</span>key<span class="punct">,</span> <span class="num">300</span><span class="punct">,</span> value<span class="punct">)</span>
+    <span class="kw">return</span> <span class="punct">{</span><span class="str">"status"</span><span class="punct">:</span> <span class="str">"streamed ✓"</span><span class="punct">}</span>
+</code></pre>
+            </div>
+        </div>
+
+        <a href="#skills" class="scroll-cta">
+            <div class="scroll-cta-line"></div>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats">
+        <div class="stats-wrap glass-card">
+            <div class="stat-item">
+                <div class="stat-val"><span class="counter" data-target="3">0</span>+</div>
+                <div class="stat-lbl">Production Projects</div>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-item">
+                <div class="stat-val"><span class="counter" data-target="15">0</span>+</div>
+                <div class="stat-lbl">Technologies Mastered</div>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-item">
+                <div class="stat-val"><span class="counter" data-target="50">0</span>%</div>
+                <div class="stat-lbl">Faster Incident Response</div>
+            </div>
+            <div class="stat-sep"></div>
+            <div class="stat-item">
+                <div class="stat-val"><span class="counter" data-target="1">0</span></div>
+                <div class="stat-lbl">Year of Internship</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="pill">Technical Arsenal</span>
+                <h2>Skills &amp; <span class="grad">Tech Stack</span></h2>
+                <p>Technologies I use to build resilient, scalable, production-grade systems</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card glass-card reveal" data-delay="0">
+                    <div class="skill-icon" style="--c:#4299e1"><i class="fab fa-python"></i></div>
+                    <h3>Primary Stack</h3>
+                    <div class="badge-wrap">
+                        <span class="badge b-blue"><i class="fab fa-python"></i> Python</span>
+                        <span class="badge b-teal"><img src="https://cdn.simpleicons.org/fastapi/009688" width="13"
+                                alt="" /> FastAPI</span>
+                        <span class="badge b-blue"><i class="fas fa-plug"></i> RESTful API</span>
+                        <span class="badge b-purple"><i class="fas fa-database"></i> PostgreSQL</span>
+                        <span class="badge b-blue"><i class="fas fa-terminal"></i> SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal" data-delay="80">
+                    <div class="skill-icon" style="--c:#ed8936"><i class="fas fa-bars-staggered"></i></div>
+                    <h3>Distributed Systems</h3>
+                    <div class="badge-wrap">
+                        <span class="badge b-orange"><img src="https://cdn.simpleicons.org/apachekafka/ffffff"
+                                width="13" alt="" /> Kafka</span>
+                        <span class="badge b-red"><img src="https://cdn.simpleicons.org/redis/FF4438" width="13"
+                                alt="" /> Redis</span>
+                        <span class="badge b-green"><img src="https://cdn.simpleicons.org/celery/37814A" width="13"
+                                alt="" /> Celery</span>
+                        <span class="badge b-orange"><img src="https://cdn.simpleicons.org/rabbitmq/FF6600" width="13"
+                                alt="" /> RabbitMQ</span>
+                        <span class="badge b-blue"><i class="fas fa-right-left"></i> MQ</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal" data-delay="160">
+                    <div class="skill-icon" style="--c:#48bb78"><i class="fas fa-cloud"></i></div>
+                    <h3>Cloud &amp; Database</h3>
+                    <div class="badge-wrap">
+                        <span class="badge b-green"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="13"
+                                alt="" /> Supabase</span>
+                        <span class="badge b-orange"><img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="13"
+                                alt="" /> AWS S3/EC2</span>
+                        <span class="badge b-purple"><i class="fas fa-magnifying-glass"></i> pgvector</span>
+                        <span class="badge b-blue"><i class="fas fa-diagram-project"></i> Schema Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal" data-delay="240">
+                    <div class="skill-icon" style="--c:#63b3ed"><i class="fas fa-ship"></i></div>
+                    <h3>DevOps &amp; Monitoring</h3>
+                    <div class="badge-wrap">
+                        <span class="badge b-blue"><img src="https://cdn.simpleicons.org/docker/2496ED" width="13"
+                                alt="" /> Docker</span>
+                        <span class="badge b-blue"><img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="13"
+                                alt="" /> Kubernetes</span>
+                        <span class="badge b-orange"><img src="https://cdn.simpleicons.org/prometheus/E6522C" width="13"
+                                alt="" /> Prometheus</span>
+                        <span class="badge b-orange"><img src="https://cdn.simpleicons.org/grafana/F46800" width="13"
+                                alt="" /> Grafana</span>
+                        <span class="badge b-teal"><img src="https://cdn.simpleicons.org/elasticstack/005571" width="13"
+                                alt="" /> ELK Stack</span>
+                        <span class="badge b-red"><img src="https://cdn.simpleicons.org/git/F05032" width="13" alt="" />
+                            Git</span>
+                        <span class="badge b-orange"><img src="https://cdn.simpleicons.org/postman/FF6C37" width="13"
+                                alt="" /> Postman</span>
+                    </div>
+                </div>
+
+                <div class="skill-card glass-card reveal" data-delay="320">
+                    <div class="skill-icon" style="--c:#9f7aea"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Domain Expertise</h3>
+                    <div class="badge-wrap">
+                        <span class="badge b-purple"><i class="fas fa-key"></i> JWT Auth</span>
+                        <span class="badge b-purple"><i class="fas fa-lock"></i> Bcrypt</span>
+                        <span class="badge b-teal"><i class="fas fa-cubes"></i> Microservices</span>
+                        <span class="badge b-green"><i class="fas fa-brain"></i> RAG / AI Search</span>
+                        <span class="badge b-blue"><i class="fas fa-code-branch"></i> Event-Driven</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="pill">Career</span>
+                <h2>Work <span class="grad">Experience</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="tl-item glass-card reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-header">
+                        <div class="tl-title-block">
+                            <h3>Backend Development Intern</h3>
+                            <span class="tl-company"><i class="fas fa-building"></i> LogicHive</span>
+                        </div>
+                        <div class="tl-meta">
+                            <span><i class="fas fa-calendar-alt"></i> Jan 2026 – Present</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Mangaluru, KA</span>
+                            <span class="status-badge"><span class="dot-green"></span>Active</span>
+                        </div>
+                    </div>
+                    <ul class="tl-list">
+                        <li><i class="fas fa-chevron-right"></i>
+                            Developed a centralized system to manage and track high-fidelity <strong>3D assets</strong>
+                            via cloud storage.
+                        </li>
+                        <li><i class="fas fa-chevron-right"></i>
+                            Built an automated conversion pipeline transforming <strong>3D meshes → PCD formats</strong>
+                            for AI training datasets.
+                        </li>
+                        <li><i class="fas fa-chevron-right"></i>
+                            Secured company assets by implementing a custom <strong>JWT-based role-access
+                                authentication</strong> layer.
+                        </li>
+                        <li><i class="fas fa-chevron-right"></i>
+                            Streamlined data ingestion, reducing <strong>time-to-production</strong> for 3D assets in
+                            cloud buckets significantly.
+                        </li>
+                    </ul>
+                    <div class="tl-tags">
+                        <span>FastAPI</span><span>JWT</span><span>AWS
+                            S3</span><span>Python</span><span>PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="pill">Engineering</span>
+                <h2>Featured <span class="grad">Projects</span></h2>
+                <p>Systems engineered for scale, resilience, and real-time performance</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <div class="proj-card glass-card reveal" data-delay="0">
+                    <div class="proj-num">01</div>
+                    <div class="proj-top">
+                        <div class="proj-icon" style="--c:#63b3ed"><i class="fas fa-wave-square"></i></div>
+                        <a href="https://github.com/jamshee14" target="_blank" class="proj-gh"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                    <h3>Distributed Real-Time Event Streaming Platform</h3>
+                    <p>High-throughput messaging hub for microservice communication. Redis caching layer ensures
+                        zero-delay event processing; Kubernetes auto-scales based on live demand.</p>
+                    <div class="proj-stats">
+                        <div class="pstat"><i class="fas fa-bolt"></i> Zero-delay processing</div>
+                        <div class="pstat"><i class="fas fa-maximize"></i> Auto-scaling</div>
+                        <div class="pstat"><i class="fas fa-arrows-split-up-and-left"></i> Decoupled services</div>
+                    </div>
+                    <div class="proj-tags">
+                        <span>FastAPI</span><span>Apache
+                            Kafka</span><span>RabbitMQ</span><span>Redis</span><span>Kubernetes</span>
+                    </div>
+                </div>
+
+                <div class="proj-card glass-card reveal" data-delay="120">
+                    <div class="proj-num">02</div>
+                    <div class="proj-top">
+                        <div class="proj-icon" style="--c:#9f7aea"><i class="fas fa-search"></i></div>
+                        <a href="https://github.com/jamshee14" target="_blank" class="proj-gh"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                    <h3>Scalable Semantic Search Engine for Enterprise Data</h3>
+                    <p>Intelligent search tool for semantic discovery across PDFs and unstructured text. AI-powered RAG
+                        pipeline summarizes corporate documents into precise, actionable answers.</p>
+                    <div class="proj-stats">
+                        <div class="pstat"><i class="fas fa-brain"></i> RAG-powered retrieval</div>
+                        <div class="pstat"><i class="fas fa-file-alt"></i> PDF understanding</div>
+                        <div class="pstat"><i class="fas fa-robot"></i> OpenAI integration</div>
+                    </div>
+                    <div class="proj-tags">
+                        <span>Python</span><span>pgvector</span><span>OpenAI API</span><span>AWS
+                            EC2</span><span>FastAPI</span>
+                    </div>
+                </div>
+
+                <div class="proj-card glass-card reveal" data-delay="240">
+                    <div class="proj-num">03</div>
+                    <div class="proj-top">
+                        <div class="proj-icon" style="--c:#68d391"><i class="fas fa-chart-line"></i></div>
+                        <a href="https://github.com/jamshee14" target="_blank" class="proj-gh"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+                    <h3>Cloud-Native Observability &amp; Monitoring Suite</h3>
+                    <p>Full health dashboard tracking API metrics to detect bottlenecks. Centralized ELK logging +
+                        automated alerting slashed incident response time by 50%.</p>
+                    <div class="proj-stats">
+                        <div class="pstat"><i class="fas fa-gauge-high"></i> Real-time metrics</div>
+                        <div class="pstat"><i class="fas fa-bell"></i> 50% faster response</div>
+                        <div class="pstat"><i class="fas fa-bug"></i> Auto-alerting</div>
+                    </div>
+                    <div class="proj-tags">
+                        <span>ELK
+                            Stack</span><span>Prometheus</span><span>Grafana</span><span>Docker</span><span>PostgreSQL</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="pill">Academic</span>
+                <h2>Edu<span class="grad">cation</span></h2>
+            </div>
+            <div class="edu-grid">
+
+                <div class="edu-card glass-card reveal">
+                    <div class="edu-left">
+                        <div class="edu-icon"><i class="fas fa-university"></i></div>
+                        <div class="edu-line"></div>
+                    </div>
+                    <div class="edu-right">
+                        <div class="edu-badge">B.E.</div>
+                        <h3>St. Joseph Engineering College</h3>
+                        <p class="edu-deg">Bachelor of Engineering — Computer Science &amp; Business Systems</p>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2022 – 2026</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Mangaluru, KA</span>
+                            <span class="ongoing-badge"><span class="dot-green"></span> Ongoing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edu-card glass-card reveal" data-delay="150">
+                    <div class="edu-left">
+                        <div class="edu-icon"><i class="fas fa-school"></i></div>
+                    </div>
+                    <div class="edu-right">
+                        <div class="edu-badge">PUC &amp; SSLC</div>
+                        <h3>Karnataka State Board</h3>
+                        <p class="edu-deg">Focus on Physics, Chemistry &amp; Mathematics</p>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-star"></i> PUC — 84%</span>
+                            <span><i class="fas fa-star"></i> SSLC — 84%</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="pill">Recognition</span>
+                <h2>Achieve<span class="grad">ments</span></h2>
+            </div>
+            <div class="ach-grid">
+                <div class="ach-card glass-card reveal">
+                    <div class="ach-glow"></div>
+                    <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>State-Level Athlete</h3>
+                    <p>Represented the <strong>Karnataka U-16 Cricket Team</strong> — demonstrating elite discipline,
+                        strategy and teamwork at the highest state level.</p>
+                </div>
+                <div class="ach-card glass-card reveal" data-delay="120">
+                    <div class="ach-glow"></div>
+                    <div class="ach-icon"><i class="fas fa-medal"></i></div>
+                    <h3>Individual Sports Champion</h3>
+                    <p>Awarded <strong>"Individual Sports Champion"</strong> for sustained excellence across multiple
+                        athletic disciplines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="pill">Let's Connect</span>
+                <h2>Get In <span class="grad">Touch</span></h2>
+                <p>Currently open to backend engineering roles &amp; exciting system design projects</p>
+            </div>
+            <div class="contact-grid">
+
+                <div class="contact-info glass-card reveal">
+                    <h3>Reach Out Directly</h3>
+                    <div class="cinfo-list">
+                        <a href="mailto:kjamshee14@gmail.com" class="cinfo-item">
+                            <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
+                            <div><span class="clabel">Email</span><span class="cval">kjamshee14@gmail.com</span></div>
+                        </a>
+                        <a href="tel:+917899533427" class="cinfo-item">
+                            <div class="cinfo-icon"><i class="fas fa-phone"></i></div>
+                            <div><span class="clabel">Phone</span><span class="cval">+91 7899 533 427</span></div>
+                        </a>
+                        <a href="https://linkedin.com/in/khalander-jamsheed" target="_blank" class="cinfo-item">
+                            <div class="cinfo-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div><span class="clabel">LinkedIn</span><span class="cval">khalander-jamsheed</span></div>
+                        </a>
+                        <a href="https://github.com/jamshee14" target="_blank" class="cinfo-item">
+                            <div class="cinfo-icon"><i class="fab fa-github"></i></div>
+                            <div><span class="clabel">GitHub</span><span class="cval">jamshee14</span></div>
+                        </a>
+                        <div class="cinfo-item no-hover">
+                            <div class="cinfo-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div><span class="clabel">Location</span><span class="cval">Mangalore, Karnataka,
+                                    India</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta glass-card reveal" data-delay="150">
+                    <div class="cta-badge">Available for Work</div>
+                    <div class="cta-icon-ring"><i class="fas fa-rocket"></i></div>
+                    <h3>Ready to build<br />something remarkable?</h3>
+                    <p>Whether it's a distributed streaming pipeline, a backend API, or a cloud-native architecture —
+                        let's make it exceptional.</p>
+                    <a href="mailto:kjamshee14@gmail.com" class="btn btn-primary btn-lg">
+                        <i class="fas fa-paper-plane"></i> Send a Message
+                    </a>
+                    <div class="cta-links">
+                        <a href="https://github.com/jamshee14" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://linkedin.com/in/khalander-jamsheed" target="_blank"><i
+                                class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo"><span class="logo-bracket">&lt;</span>KJ<span class="logo-bracket">/&gt;</span>
+            </div>
+            <p class="footer-tagline">Architecting the backend of tomorrow — one API at a time.</p>
+            <div class="footer-links">
+                <a href="https://github.com/jamshee14" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/khalander-jamsheed" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:kjamshee14@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Khalander Jamsheed &nbsp;·&nbsp; Built with passion &amp; FastAPI energy
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
